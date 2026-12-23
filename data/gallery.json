@@ -1,8 +1,64 @@
 [
     {
-        "folder_name" : "Regular Classes",
-        "cover_img" : "./img/gallery/general/20220916_195938.jpg",
-        "images" : [
+        "folder_name": "Guruvandana – YIC July 2026",
+        "cover_img": "./img/gallery/guruvandana_compressed/gop_1297.jpg",
+        "images": [
+            "./img/gallery/guruvandana_compressed/gop_1297.jpg",
+            "./img/gallery/guruvandana_compressed/gop_1298.jpg",
+            "./img/gallery/guruvandana_compressed/gop_1299.jpg",
+            "./img/gallery/guruvandana_compressed/gop_1300.jpg",
+            "./img/gallery/guruvandana_compressed/gop_1301.jpg",
+            "./img/gallery/guruvandana_compressed/gop_1302.jpg",
+            "./img/gallery/guruvandana_compressed/gop_1303.jpg",
+            "./img/gallery/guruvandana_compressed/gop_1304.jpg",
+            "./img/gallery/guruvandana_compressed/gop_1305.jpg",
+            "./img/gallery/guruvandana_compressed/gop_1306.jpg",
+            "./img/gallery/guruvandana_compressed/gop_1307.jpg",
+            "./img/gallery/guruvandana_compressed/gop_1308.jpg",
+            "./img/gallery/guruvandana_compressed/gop_1309.jpg",
+            "./img/gallery/guruvandana_compressed/gop_1310.jpg",
+            "./img/gallery/guruvandana_compressed/gop_1311.jpg",
+            "./img/gallery/guruvandana_compressed/gop_1312.jpg",
+            "./img/gallery/guruvandana_compressed/gop_1313.jpg",
+            "./img/gallery/guruvandana_compressed/gop_1314.jpg",
+            "./img/gallery/guruvandana_compressed/gop_1315.jpg",
+            "./img/gallery/guruvandana_compressed/gop_1316.jpg",
+            "./img/gallery/guruvandana_compressed/gop_1317.jpg",
+            "./img/gallery/guruvandana_compressed/gop_1318.jpg",
+            "./img/gallery/guruvandana_compressed/gop_1319.jpg",
+            "./img/gallery/guruvandana_compressed/gop_1320.jpg",
+            "./img/gallery/guruvandana_compressed/gop_1321.jpg",
+            "./img/gallery/guruvandana_compressed/gop_1322.jpg",
+            "./img/gallery/guruvandana_compressed/gop_1323.jpg",
+            "./img/gallery/guruvandana_compressed/gop_1324.jpg",
+            "./img/gallery/guruvandana_compressed/gop_1325.jpg",
+            "./img/gallery/guruvandana_compressed/gop_1326.jpg",
+            "./img/gallery/guruvandana_compressed/gop_1327.jpg",
+            "./img/gallery/guruvandana_compressed/gop_1328.jpg",
+            "./img/gallery/guruvandana_compressed/gop_1330.jpg",
+            "./img/gallery/guruvandana_compressed/gop_1332.jpg",
+            "./img/gallery/guruvandana_compressed/gop_1335.jpg",
+            "./img/gallery/guruvandana_compressed/gop_1336.jpg",
+            "./img/gallery/guruvandana_compressed/gop_1337.jpg",
+            "./img/gallery/guruvandana_compressed/gop_1338.jpg",
+            "./img/gallery/guruvandana_compressed/gop_1339.jpg",
+            "./img/gallery/guruvandana_compressed/gop_1340.jpg",
+            "./img/gallery/guruvandana_compressed/gop_1341.jpg",
+            "./img/gallery/guruvandana_compressed/gop_1342.jpg",
+            "./img/gallery/guruvandana_compressed/gop_1343.jpg",
+            "./img/gallery/guruvandana_compressed/gop_1344.jpg",
+            "./img/gallery/guruvandana_compressed/gop_1345.jpg",
+            "./img/gallery/guruvandana_compressed/gop_1347.jpg",
+            "./img/gallery/guruvandana_compressed/gop_1349.jpg",
+            "./img/gallery/guruvandana_compressed/gop_1350.jpg",
+            "./img/gallery/guruvandana_compressed/gop_1351.jpg",
+            "./img/gallery/guruvandana_compressed/gop_1352.jpg"
+        ]
+    },
+    {
+        "folder_name": "Regular Classes",
+        "cover_img": "./img/gallery/general/20220916_195938.jpg",
+        "images": [
             "./img/gallery/general_compressed/20230217_080841.jpg",
             "./img/gallery/general_compressed/20230315_091408.jpg",
             "./img/gallery/general_compressed/20230706_091946.jpg",
@@ -13,7 +69,7 @@
             "./img/gallery/general_compressed/20230123_164646.jpg",
             "./img/gallery/general_compressed/20230206_113237.jpg",
             "./img/gallery/general_compressed/20230224_111814.jpg",
-            "./img/gallery/general_compressed/20230224_111944.jpg", 
+            "./img/gallery/general_compressed/20230224_111944.jpg",
             "./img/gallery/general_compressed/20230315_091349.jpg",
             "./img/gallery/general_compressed/IMG-202e023.jpg",
             "./img/gallery/general_compressed/IMG-2023022.jpg",
@@ -21,23 +77,23 @@
         ]
     },
     {
-        "folder_name" : "Kere Habba Event",
-        "cover_img" : "./img/gallery/kere_habba/20230312_073603.jpg",
-        "images" : [
+        "folder_name": "Kere Habba Event",
+        "cover_img": "./img/gallery/kere_habba/20230312_073603.jpg",
+        "images": [
             "./img/gallery/kere_habba_compressed/20230312_072624.jpg",
             "./img/gallery/kere_habba_compressed/20230312_072836.jpg",
             "./img/gallery/kere_habba_compressed/20230312_073306.jpg",
             "./img/gallery/kere_habba_compressed/20230312_073439.jpg",
-            "./img/gallery/kere_habba_compressed/20230312_073459.jpg", 
+            "./img/gallery/kere_habba_compressed/20230312_073459.jpg",
             "./img/gallery/kere_habba_compressed/20230312_073521.jpg",
             "./img/gallery/kere_habba_compressed/20230312_073603.jpg",
             "./img/gallery/kere_habba_compressed/20230312_073603.jpg"
         ]
     },
     {
-        "folder_name" : "Centre's Premise",
-        "cover_img" : "./img/gallery/premise/20230917_075454.jpg",
-        "images" : [
+        "folder_name": "Centre's Premise",
+        "cover_img": "./img/gallery/premise/20230917_075454.jpg",
+        "images": [
             "./img/gallery/premise/20230917_075411.jpg",
             "./img/gallery/premise/20230917_075604.jpg",
             "./img/gallery/premise/20230917_075651.jpg",
@@ -45,9 +101,9 @@
         ]
     },
     {
-        "folder_name" : "Advance Yoga Class",
-        "cover_img" : "./img/gallery/advanced_yoga/9.jpg",
-        "images" : [
+        "folder_name": "Advance Yoga Class",
+        "cover_img": "./img/gallery/advanced_yoga/9.jpg",
+        "images": [
             "./img/gallery/advanced_yoga/1.jpg",
             "./img/gallery/advanced_yoga/2.jpg",
             "./img/gallery/advanced_yoga/3.jpg",
@@ -60,26 +116,26 @@
         ]
     },
     {
-        "folder_name" : "Senior Citizen Classes",
-        "cover_img" : "./img/gallery/senior_citizen/senior.jpg",
-        "images" : [
+        "folder_name": "Senior Citizen Classes",
+        "cover_img": "./img/gallery/senior_citizen/senior.jpg",
+        "images": [
             "./img/gallery/senior_citizen/20220530_090654.jpg",
             "./img/gallery/senior_citizen/20220530_091242.jpg",
             "./img/gallery/senior_citizen/20220530_091640.jpg",
             "./img/gallery/senior_citizen/20220530_092950.jpg",
-            "./img/gallery/senior_citizen/20230315_092806.jpg", 
+            "./img/gallery/senior_citizen/20230315_092806.jpg",
             "./img/gallery/senior_citizen/20230706_085231.jpg",
             "./img/gallery/senior_citizen/20230706_090900.jpg",
             "./img/gallery/senior_citizen/20230706_091003.jpg",
             "./img/gallery/senior_citizen/20230706_091143.jpg",
-            "./img/gallery/senior_citizen/20230706_091830.jpg", 
+            "./img/gallery/senior_citizen/20230706_091830.jpg",
             "./img/gallery/senior_citizen/20230706_092115.jpg"
         ]
     },
     {
-        "folder_name" : "YIC",
-        "cover_img" : "./img/gallery/yic/4.jpg",
-        "images" : [
+        "folder_name": "YIC",
+        "cover_img": "./img/gallery/yic/4.jpg",
+        "images": [
             "./img/gallery/yic/20220709_111936.jpg",
             "./img/gallery/yic/IMG-20220702-WA0004.jpg",
             "./img/gallery/yic/1.jpg",
@@ -92,17 +148,14 @@
             "./img/gallery/yic/8.jpg",
             "./img/gallery/yic/9.jpg",
             "./img/gallery/yic/10.jpg"
-            
         ]
     },
     {
-        "folder_name" : "Dr. Nagendra Sir Visit",
-        "cover_img" : "./img/gallery/dr_nagendra/2.jpg",
-        "images" : [
+        "folder_name": "Dr. Nagendra Sir Visit",
+        "cover_img": "./img/gallery/dr_nagendra/2.jpg",
+        "images": [
             "./img/gallery/dr_nagendra/1.jpg",
             "./img/gallery/dr_nagendra/3.jpg"
-            
         ]
     }
-    
 ]

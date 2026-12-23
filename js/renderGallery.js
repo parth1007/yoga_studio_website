@@ -65,7 +65,7 @@ export function renderImages(images,j) {
         var html = `
             <div class=" folder-item ">
                 <a href=${images[i]} data-fancybox="gallery-${j}">
-                    <img src=${images[i]} />
+                    <img src=${images[i]} loading="lazy" />
                 </a>
             </div>
         `

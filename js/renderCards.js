@@ -88,6 +88,14 @@ export function renderTestimonialCard() {
           <button class="feedbackBtn readMoreBtn" id="readMoreBtn${i}"> Read More </button>
         `:''
         }
+        ${testimonialData[i].photo ?
+        `
+          <div class="feedback-photo">
+            <img src="${testimonialData[i].photo}" alt="${testimonialData[i].person}">
+            <span>${testimonialData[i].person}${testimonialData[i].designation ? ', ' + testimonialData[i].designation : ''}</span>
+          </div>
+        `:''
+        }
         <img class="quote-vec" src="img/quote.png">
       </div>
     `;
